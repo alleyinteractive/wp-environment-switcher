@@ -7,7 +7,7 @@
  * Author: Sean Fisher
  * Author URI: https://github.com/alleyinteractive/wp-environment-switcher
  * Requires at least: 5.5.0
- * Tested up to: 7.1
+ * Tested up to: 7.1.5
  * Requires PHP: 8.3
  *
  * Text Domain: wp-environment-switcher
